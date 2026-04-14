@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="30dp"
+    android:layout_height="match_parent"
+    tools:context=".Admin">
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="INPUT DATA BUKU"
+        android:textSize="40dp"
+        android:gravity="center"
+        tools:layout_editor_absoluteX="171dp"
+        tools:layout_editor_absoluteY="22dp" />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/idbuku1"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="ID Buku"
+            android:textSize="20dp"
+            tools:layout_editor_absoluteX="171dp"
+            tools:layout_editor_absoluteY="22dp" />
+
+
+
+    </LinearLayout>
+
+
+    <EditText
+        android:id="@+id/in_judul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Masukkan Judul Buku"
+        android:inputType="text"
+        android:minHeight="48dp"
+        tools:layout_editor_absoluteX="100dp"
+        tools:layout_editor_absoluteY="106dp" />
+
+    <EditText
+        android:id="@+id/in_penerbit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Masukkan Penerbit"
+        android:inputType="text"
+        android:minHeight="48dp"
+        tools:layout_editor_absoluteX="101dp"
+        tools:layout_editor_absoluteY="165dp" />
+
+    <EditText
+        android:id="@+id/in_tahun"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Masukkan Tahun Terbit"
+        android:inputType="text"
+        android:minHeight="48dp"
+        tools:layout_editor_absoluteX="100dp"
+        tools:layout_editor_absoluteY="233dp" />
+
+    <EditText
+        android:id="@+id/stock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Masukkan stock buku"
+        android:inputType="text"
+        android:minHeight="48dp"
+        tools:layout_editor_absoluteX="100dp"
+        tools:layout_editor_absoluteY="233dp" />
+
+    <EditText
+        android:id="@+id/in_ringkasan"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Masukkan Ringkasan Buku"
+        tools:layout_editor_absoluteX="101dp"
+        tools:layout_editor_absoluteY="297dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonsimpan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Simpan"
+            tools:layout_editor_absoluteX="159dp"
+            tools:layout_editor_absoluteY="365dp" />
+        <Button
+            android:id="@+id/buttonbatal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Batal"
+            tools:layout_editor_absoluteX="159dp"
+            tools:layout_editor_absoluteY="365dp" />
+    </LinearLayout>
+
+</LinearLayout>

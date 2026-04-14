@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "759987202440",
+    "project_id": "peminjamanbukurd",
+    "storage_bucket": "peminjamanbukurd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759987202440:android:5e7176b193e333f192323d",
+        "android_client_info": {
+          "package_name": "com.example.peminjaman_buku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQbSuy2Ork2Ud7vuRJDaRtU-1LgLSzBjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
